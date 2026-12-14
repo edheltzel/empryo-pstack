@@ -16,16 +16,29 @@ ${style}
 text{font-family:-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif;fill:#EBFAFA}
 .mu{fill:#7081D0}.cap{font-family:ui-monospace,Menlo,monospace;font-size:28px;letter-spacing:.12em;fill:#A48CF2}
 </style>
+<defs>
+<radialGradient id="glow" cx="300" cy="300" r="360" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#A48CF2" stop-opacity=".30"/><stop offset=".55" stop-color="#A48CF2" stop-opacity=".09"/><stop offset="1" stop-color="#A48CF2" stop-opacity="0"/></radialGradient>
+<radialGradient id="mint" cx="1060" cy="580" r="320" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#37F499" stop-opacity=".10"/><stop offset="1" stop-color="#37F499" stop-opacity="0"/></radialGradient>
+<linearGradient id="rule" x1="560" x2="1152" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#A48CF2" stop-opacity=".55"/><stop offset="1" stop-color="#A48CF2" stop-opacity="0"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EBFAFA" stop-opacity=".10"/><stop offset="1" stop-color="#EBFAFA" stop-opacity=".02"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EBFAFA" stop-opacity=".35"/><stop offset=".4" stop-color="#323449" stop-opacity="1"/></linearGradient>
+<clipPath id="card"><rect x="24" y="24" width="1152" height="582" rx="28"/></clipPath>
+</defs>
 <rect width="1200" height="630" fill="#171928"/>
+<g clip-path="url(#card)"><rect width="1200" height="630" fill="url(#glow)"/><rect width="1200" height="630" fill="url(#mint)"/>
+<circle cx="300" cy="300" r="200" fill="none" stroke="#A48CF2" stroke-opacity=".22" stroke-width="1.5"/>
+<circle cx="300" cy="300" r="262" fill="none" stroke="#A48CF2" stroke-opacity=".12" stroke-width="1.5"/>
+<circle cx="300" cy="300" r="328" fill="none" stroke="#A48CF2" stroke-opacity=".07" stroke-width="1.5"/></g>
 <rect x="24" y="24" width="1152" height="582" rx="28" fill="none" stroke="#323449" stroke-width="2"/>
 <ellipse cx="300" cy="480" rx="90" ry="12" fill="#A48CF2" opacity=".25"/>
 <g transform="translate(300 300)">${mote}</g>
 <text class="cap" x="560" y="150">PSTACK MORPH</text>
+<rect x="560" y="176" width="592" height="1.5" fill="url(#rule)"/>
 <text x="556" y="290" style="font-size:150px;font-weight:700;letter-spacing:-3px">PStack</text>
 <text x="560" y="360" style="font-size:38px;font-weight:600">Your pstack skills and agents,</text>
 <text x="560" y="410" style="font-size:38px;font-weight:600">in one tab.</text>
 <text class="mu" x="560" y="466" style="font-size:32px">Principles, Verification, Agents.</text>
-<rect x="560" y="506" width="300" height="64" rx="14" fill="#212337" stroke="#323449" stroke-width="2"/>
+<rect x="560" y="506" width="300" height="64" rx="14" fill="#212337"/><rect x="560" y="506" width="300" height="64" rx="14" fill="url(#glass)" stroke="url(#edge)" stroke-width="2"/>
 <text class="cap" x="582" y="548" style="font-size:26px;letter-spacing:0;fill:#37F499">/profile poteto</text>
 <text class="cap" x="1152" y="512" text-anchor="end" style="font-size:24px">MADE FOR</text>
 <g transform="translate(968 568)"><g transform="scale(0.05)">${wordmark}</g></g>
