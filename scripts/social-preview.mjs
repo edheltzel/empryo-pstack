@@ -40,8 +40,8 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Ari
 <text class="mu" x="560" y="466" style="font-size:32px">Principles, Verification, Agents.</text>
 <rect x="560" y="506" width="300" height="64" rx="14" fill="#212337"/><rect x="560" y="506" width="300" height="64" rx="14" fill="url(#glass)" stroke="url(#edge)" stroke-width="2"/>
 <text class="cap" x="582" y="548" style="font-size:26px;letter-spacing:0;fill:#37F499">/profile poteto</text>
-<text class="cap" x="1152" y="512" text-anchor="end" style="font-size:24px">MADE FOR</text>
-<g transform="translate(968 568)"><g transform="scale(0.05)">${wordmark}</g></g>
+<text class="cap" x="1152" y="84" text-anchor="end" style="font-size:24px">MADE FOR</text>
+<g transform="translate(1028 134)"><g transform="scale(0.034)">${wordmark}</g></g>
 </svg>`;
 
 fs.writeFileSync('screenshots/social-preview.svg', svg);
