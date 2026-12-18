@@ -48,9 +48,21 @@ Remove **PStack** from the Morphs panel. Your skills, custom agents and profiles
 
 ## Release
 
-Start with a clean checkout of the reviewed commit and a configured Git identity. Run `fish publish.fish` or `sh publish.sh` for the first public release. Both use Git and the GitHub CLI (`gh`) signed in as `edheltzel`. They publish the reviewed commit as `master` in a new public repo and tag it `v1.0.0`. They do not read your live settings.
+The latest release is [v1.0.1](https://github.com/edheltzel/empryo-pstack/releases/tag/v1.0.1): the title-bar icon opens the PStack page instead of dragging the window. See [all releases](https://github.com/edheltzel/empryo-pstack/releases).
 
-If the repo was created but publishing stopped, fix the error and rerun the same command with `--resume`. The public repo must be empty or contain only the matching `master` and `v1.0.0` refs.
+`pstack.json` is a copy of [`empryo/pstack.morph.json`](https://github.com/edheltzel/pstack-plugin/blob/master/empryo/pstack.morph.json) in the pstack plugin. Change the morph there first, then copy it here.
+
+To cut a release, merge the change to `master`, then tag that commit and create the release on it:
+
+```
+git tag -a vX.Y.Z <sha> -m vX.Y.Z
+git push origin refs/tags/vX.Y.Z
+gh release create vX.Y.Z --target <sha>
+```
+
+### First publish
+
+`fish publish.fish` and `sh publish.sh` were for the first public release only. Both use Git and the GitHub CLI (`gh`) signed in as `edheltzel`. They publish the reviewed commit as `master` in a new public repo and tag it `v1.0.0`. They do not read your live settings. If publishing stopped after the repo was created, fix the error and rerun the same command with `--resume`.
 
 ## License
 
