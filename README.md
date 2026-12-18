@@ -25,7 +25,7 @@ Or open the Morphs panel and paste this repo's [pstack.json](pstack.json) link.
 
 ## Features
 
-Click **PStack** in the title bar to open the workspace tab.
+Click the **PStack** icon in the title bar to open the workspace tab. The icon is the theme's yellow while the `poteto` profile is on, and muted like the other title-bar icons when it is off. The color needs the Empryo desktop app.
 
 - **Principles**, **Verification** and **Other skills** group skills by name. Each entry shows a short description.
 - **Agents and profiles** lists custom agents, including ones outside pstack.
@@ -34,7 +34,7 @@ Click **PStack** in the title bar to open the workspace tab.
 
 ## How it works
 
-Every two minutes, the morph reads up to 200 installed skills and 60 custom agents from Empryo. The counts come from those feeds, not just the entries in the pstack groups.
+Every two minutes, the morph reads up to 400 installed skills and 60 custom agents from Empryo. The counts are labelled installed skills and custom agents because they include everything installed, not just the entries in the pstack groups. Every 30 seconds it reads your profiles to see whether the profile named exactly `poteto` is on.
 
 | Skill name pattern | Tab |
 |---|---|
